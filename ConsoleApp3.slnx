@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClassLibrary1/ClassLibrary1.csproj" Id="e30c948f-4623-4733-ad20-17f9dff100a5" />
+  <Project Path="WindowsFormsApp1/WindowsFormsApp1.csproj" Id="1283fb26-e0dc-4e80-bb51-3188f08bbd63" />
+</Solution>
